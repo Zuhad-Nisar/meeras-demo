@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="screenshots/logo.jpeg" alt="Meeras Couture" width="250" />
+  <img src="screenshots/logo.png" alt="Meeras Couture" width="500" />
 </p>
 
 <h3 align="center">Premium Abayas E-Commerce Platform</h3>
@@ -25,14 +25,41 @@ Meeras Couture is a premium abayas brand. This custom WordPress theme was built 
 
 ---
 
-## Collection Preview
+## Screenshots
+
+### Homepage — Hero
+Full-bleed hero with animated lantern imagery, "A legacy of grace" tagline, and Explore Collection CTA.
 
 <p align="center">
-  <img src="screenshots/collection-3.jpeg" alt="Collection" width="250" />
-  &nbsp;&nbsp;
-  <img src="screenshots/collection-1.jpeg" alt="Collection" width="250" />
-  &nbsp;&nbsp;
-  <img src="screenshots/collection-2.jpeg" alt="Collection" width="250" />
+  <img src="screenshots/01-hero.png" alt="Homepage Hero" width="700" />
+</p>
+
+### Shop by Occasion
+Curated category cards — Everyday, Formal, Eid Collection, Work Wear — with gold accent icons and hover effects.
+
+<p align="center">
+  <img src="screenshots/02-products.png" alt="Shop by Occasion" width="700" />
+</p>
+
+### Brand Story
+Editorial-style brand story section with photography and "Read Our Story" CTA.
+
+<p align="center">
+  <img src="screenshots/03-newsletter.png" alt="Brand Story" width="700" />
+</p>
+
+### About Page
+About page with alternate hero imagery and brand narrative.
+
+<p align="center">
+  <img src="screenshots/04-about.png" alt="About Page" width="700" />
+</p>
+
+### Footer — Payment & Navigation
+Structured footer with newsletter signup, navigation links, and local payment methods (COD, JazzCash, Easypaisa, SadaPay, NayaPay, Raast).
+
+<p align="center">
+  <img src="screenshots/05-footer.png" alt="Footer" width="700" />
 </p>
 
 ---
